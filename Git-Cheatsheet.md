@@ -65,5 +65,5 @@ Now, you can add a readme file to your project, so people will be able to read a
 
 
 ### Sources: 
-https://www.reddit.com/r/learnprogramming/comments/7yf4f8/cheat_sheet_on_the_very_basics_of_github_and_git/
-https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/
+* https://www.reddit.com/r/learnprogramming/comments/7yf4f8/cheat_sheet_on_the_very_basics_of_github_and_git/
+* https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/
