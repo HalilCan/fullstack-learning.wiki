@@ -7,7 +7,7 @@ c. Configure your username and email:
 
 Sign up for Github account (https://github.com)
 
-`git config --global user.name <your user name>`
+`git config --global user.name <your user name>` \n
 `git config --global user.email <your email address>`
 
 I would suggest registering using the email you used in your Git configuration above.
