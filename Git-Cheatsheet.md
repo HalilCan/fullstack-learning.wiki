@@ -7,18 +7,18 @@ c. Configure your username and email:
 
 Sign up for Github account (https://github.com)
 
-<git config --global user.name <your user name>>
-<git config --global user.email <your email address>>
+`git config --global user.name <your user name>`
+`git config --global user.email <your email address>`
 
 I would suggest registering using the email you used in your Git configuration above.
 ## Create and Commit
 
     In your project folder, make a .gitignore file that has the names of things you don't want to be version controlled (e.g., docx, *exe, pycache folders, and anything else you want hidden).
-    <cd> to your project folder, and enter <git init>. You know have a local github repository. You pretty much are done.
-    <git status> to see what's up.
-    <git add .> to add everything to staging area.
-    <touch .gitignore> to create a gitignore file, which you should populate with files specific to your session, so that you do not break the repo.
-    <git commit -m "my first commit!"> to commit to repository
+    `cd` to your project folder, and enter `git init`. You know have a local github repository. You pretty much are done.
+    `git status` to see what's up.
+    `git add .` to add everything to staging area.
+    `touch .gitignore` to create a gitignore file, which you should populate with files specific to your session, so that you do not break the repo.
+    `git commit -m "my first commit!"` to commit to repository
 
 Now work on your project locally. When you have something cool, then commit it with commands 3 and 5. You are using git. When you create new files, use <git add> to add them to the repository. Use git status to see what's going on in your repository.
 
@@ -28,11 +28,11 @@ At github, point and click and such to create repository with project name that 
 
 Connect your local repository to the remote one using that url you just got. At your terminal:
 
-<git remote add origin https://github.com/yourname/foo.git>
+`git remote add origin https://github.com/yourname/foo.git`
 
 Push your local repository to github:
 
-<git push origin master>
+`git push origin master`
 It will ask you for your remote username and password.
 
 And now, whenever you have finished working on your local machine, just enter that same command from step 3 and your work will be pushed to github!
