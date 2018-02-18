@@ -1,5 +1,5 @@
-## Get things set up with Git and GitHub
-### Set up Git locally
+# Get things set up with Git and GitHub
+## Set up Git locally
 
 1. Download and install Git (http://git-scm.com/downloads)
 2. If not in linux, open git terminal (Git Bash). In linux, it just works.
@@ -41,4 +41,29 @@ Have fun
 
 Now, you can add a readme file to your project, so people will be able to read about it: github will show it automatically for you. Once you hit a snag or need more information about more complicated stuff, you will be able to get it at stack overflow or google or via a book.
 
-Source: https://www.reddit.com/r/learnprogramming/comments/7yf4f8/cheat_sheet_on_the_very_basics_of_github_and_git/
+# Adding an existing project to GitHub using the command line
+
+1. Create a new repository on GitHub. To avoid errors, do not initialize the new repository with `README`, license, or `gitignore `files. You can add these files after your project has been pushed to GitHub.
+2. Change the current working directory to your local project. (using `Terminal` or `git bash
+3. Initialize the local directory as a Git repository.
+`git init`
+4. Add the files in your new local repository. This stages them for the first commit.
+`git add .`
+> Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.
+5. Commit the files that you've staged in your local repository.
+`git commit -m "First commit"`
+> Commits the tracked changes and prepares them to be pushed to a remote repository. To remove this commit and modify the file, use 'git reset --soft HEAD~1' and commit and add the file again.
+6. Copy remote repository URL field at the top of your GitHub repository's Quick Setup page, or copy the repository URL after the setup is over.
+7. In the Command prompt, add the URL for the remote repository where your local repository will be pushed.
+`git remote add origin > remote repository URL`
+> Sets the new remote
+`git remote -v`
+> Verifies the new remote URL
+8. Push the changes in your local repository to GitHub.
+`git push origin master`
+> Pushes the changes in your local repository up to the remote repository you specified as the origin
+
+
+### Sources: 
+https://www.reddit.com/r/learnprogramming/comments/7yf4f8/cheat_sheet_on_the_very_basics_of_github_and_git/
+https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/
