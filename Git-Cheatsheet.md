@@ -1,9 +1,9 @@
 ## Get things set up with Git and GitHub
 ### Set up Git locally
 
-a. Download and install Git (http://git-scm.com/downloads)
-b. If not in linux, open git terminal (Git Bash). In linux, it just works.
-c. Configure your username and email:
+1. Download and install Git (http://git-scm.com/downloads)
+2. If not in linux, open git terminal (Git Bash). In linux, it just works.
+3. Configure your username and email:
 
 Sign up for Github account (https://github.com)
 
